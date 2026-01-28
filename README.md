@@ -4,8 +4,8 @@
 
 🔗 [LinkedIn](https://www.linkedin.com/in/maximusmith)  
 
-## About Me
-I'm a Computer Science student from the University of Central Florida, ready to graduate in July 2025. With a love for all things tech, I've been diving deep into the coding world, experimenting with a medley of languages and tools.
+## Who I am
+I'm a software engineer currently working at F5, with a love for all things tech. I have a personal interest in games, tabletop and video, wearables, and TTRPGs.
 
 ## Skills & Tools 🚀
 **Languages**: Java, Kotlin, SQL, C#, C++, Python, PHP, JavaScript, TypeScript, HTML, CSS  
@@ -13,8 +13,12 @@ I'm a Computer Science student from the University of Central Florida, ready to 
 **Certifications**: Microsoft SQL Server, Unity, Android Studio  
 
 ## Experience 🔍
+**F5**
+- **Software Engineer** (August 2025 - Present): Unifying F5's documentation into one easily navigatable hub.
+- **Software Engineer Intern** (May 2023 - August 2023): Developed a demo testing the technologies for a new documentation framework.
+
 **Abbott**:
-- **Software Engineer Intern** (October 2023 - Present): Working on message bus systems using GO and various developer tools.
+- **Software Engineer Intern** (October 2023 - May 2025): Working on message bus systems using GO and various developer tools.
 
 **Meta**:  
 - **Software Engineer Intern** (May 2023 - August 2023): Enhanced the Global Search functionality, contributed to launching features to a world-wide audience, and boosted system security.  
