@@ -24,7 +24,11 @@ I'm open to frontend, backend, and full-stack roles, especially on teams making 
 
 ## Tools I use
 
-<img src="https://raw.githubusercontent.com/maximusmith529/maximusmith529/main/assets/tools.png" alt="React, TypeScript, Next.js, Python, Docker, and GitHub Actions" width="282" height="42">
+[![React](https://skillicons.dev/icons?i=react)](https://react.dev/) [![TypeScript](https://skillicons.dev/icons?i=typescript)](https://www.typescriptlang.org/) [![Next.js](https://skillicons.dev/icons?i=nextjs)](https://nextjs.org/) [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/) [![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/) [![GitHub Actions](https://skillicons.dev/icons?i=githubactions)](https://github.com/features/actions)
+
+[React](https://react.dev/) · [TypeScript](https://www.typescriptlang.org/) · [Next.js](https://nextjs.org/) · [Python](https://www.python.org/) · [Docker](https://www.docker.com/) · [GitHub Actions](https://github.com/features/actions)
+
+[Git](https://git-scm.com/) · [Node.js](https://nodejs.org/) · [React Native](https://reactnative.dev/) · [GraphQL](https://graphql.org/) · [MySQL](https://www.mysql.com/) · [SQL Server](https://www.microsoft.com/en-us/sql-server/) · [Parcel](https://parceljs.org/) · [Java Swing](https://docs.oracle.com/javase/tutorial/uiswing/) · [Unity](https://unity.com/) · [Android Studio](https://developer.android.com/studio)
 
 <br>
 
