@@ -24,12 +24,7 @@ I'm open to frontend, backend, and full-stack roles, especially on teams making 
 
 ## Tools I use
 
-<img src="https://skillicons.dev/icons?i=react" alt="React" width="42" height="42">
-<img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="42" height="42">
-<img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="42" height="42">
-<img src="https://skillicons.dev/icons?i=python" alt="Python" width="42" height="42">
-<img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="42" height="42">
-<img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="42" height="42">
+<img src="https://raw.githubusercontent.com/maximusmith529/maximusmith529/main/assets/tools.png" alt="React, TypeScript, Next.js, Python, Docker, and GitHub Actions" width="282" height="42">
 
 <br>
 
