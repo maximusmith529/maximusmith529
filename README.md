@@ -1,40 +1,37 @@
-# Hi! My name is Maximus
+# Hey, I'm Maximus
 
-📧 Shoot me an email: [maximusmith529@gmail.com](mailto:maximusmith529@gmail.com)  
+I'm a full-stack engineer and game dev in Seattle. I like making games with friends, figuring out unfamiliar systems, and building things that make someone's day a little easier. Seeing people actually use something I helped build always makes me feel amazing.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/maximusmith)  
+Outside work, I'm usually somewhere between 3D printing, painting miniatures, Magic: the Gathering, tabletop RPGs, and... League of Legends. I'm always happy to talk about any of those, or hear about whatever you're building.
 
-## Who I am
-I'm a software engineer currently working at F5, with a love for all things tech. I have a personal interest in games, tabletop and video, wearables, and TTRPGs.
+[Portfolio](https://maximussmith.info/) | [LinkedIn](https://www.linkedin.com/in/maximusmith/) | [Email](mailto:maximusmith529@gmail.com)
 
-## Skills & Tools 🚀
-**Languages**: Java, Kotlin, SQL, C#, C++, Python, PHP, JavaScript, TypeScript, HTML, CSS  
-**Tools & Technologies**: Git, Jswing, MySQL, Node.js, React, React Native, GraphQL, Parcel  
-**Certifications**: Microsoft SQL Server, Unity, Android Studio  
+## A bit of my work
 
-## Experience 🔍
-**F5**
-- **Software Engineer** (August 2025 - Present): Unifying F5's documentation into one easily navigatable hub.
-- **Software Engineer Intern** (May 2023 - August 2023): Developed a demo testing the technologies for a new documentation framework.
+- **Meta:** Built and connected the frontend and backend of Horizon Worlds global search. A/B testing showed a 17% increase in discovery search usage.
+- **F5:** Built an automated conversion system for 10,000+ documentation pages now live on the docs site, plus repository sync workflows and a RAG agent prototype for documentation.
 
-**Abbott**:
-- **Software Engineer Intern** (October 2023 - May 2025): Working on message bus systems using GO and various developer tools.
+## Projects with friends
 
-**Meta**:  
-- **Software Engineer Intern** (May 2023 - August 2023): Enhanced the Global Search functionality, contributed to launching features to a world-wide audience, and boosted system security.  
-- **University Software Engineer Intern** (May 2022 - August 2022): Spearheaded the creation of "Progress", a mobile app focused on positive routine reinforcement, while diving deep into the Android SDK.
+- **[Saberfy](https://github.com/maximusmith529/Saberfy)** converts Spotify tracks into playable Beat Saber maps. Our team took second overall and Best First Time Hackers at ShellHacks 2022. A pretty fun first in-person hackathon.
+- **[StoryForge](https://devpost.com/software/storyforge)** is a D&D-inspired solo adventure prototype we built at ShellHacks 2023. Create a character, make questionable decisions, and let the story respond.
 
-**Cybernet Technologies**:  
-- **Network Intern** (May 2017 - August 2021): Worked on WAN network setups, server management, and network security.
+## Tools I use
 
-## Current Project 🛠️
-**StoryForge**: Leading a team in creating a unique solo player adventure game utilizing AI tech. Dive in and explore! [Check it out](https://devpost.com/software/storyforge)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,nextjs,py,docker,githubactions&amp;perline=6&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,nextjs,py,docker,githubactions&amp;perline=6&amp;theme=light">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,py,docker,githubactions&amp;perline=6&amp;theme=light" alt="React, TypeScript, Next.js, Python, Docker, and GitHub Actions" width="329" height="48">
+</picture>
 
-## Projects Showcase 🌟
-- **[Saberfy](https://github.com/maximusmith529/Saberfy)**: Transmuted Spotify tracks into rhythmic beats via Python, APIs, and some JSON magic.  
-- **[Sea the Future](https://github.com/maximusmith529/Sea-the-Future)**: Led a team in developing an app visualizing the future of sea levels with C#, Unreal Augmented Reality and Mobile Development.
+## Work over time
 
-<!---
-maximusmith529/maximusmith529 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<a href="https://github.com/maximusmith529?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maximusmith529&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maximusmith529&amp;theme=default">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maximusmith529&amp;theme=default" alt="Maximus Smith's GitHub contribution activity over the past year" width="700">
+  </picture>
+</a>
+
+I'm open to frontend, backend, and full-stack roles, especially on teams making games, products people use directly, or useful developer tools. [Let's talk.](mailto:maximusmith529@gmail.com)
